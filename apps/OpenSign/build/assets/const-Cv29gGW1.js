@@ -1,0 +1,1 @@
+var e=`contracts_Template`,t=`contracts_Document`,n=`#47a3ad`,r=[.5,.75,1,1.25,1.5,1.75,2,2.25,2.5,2.75,3],i=()=>document.documentElement.getAttribute(`data-theme`)===`opensigndark`?`#CCCCCC`:`#686968`,a=/^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/;export{e as a,i,t as n,n as o,a as r,r as t};

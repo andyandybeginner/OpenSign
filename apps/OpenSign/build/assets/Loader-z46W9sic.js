@@ -1,0 +1,1 @@
+import"./chunk-CMxvf4Kt.js";import{r as e,t}from"./jsx-runtime-B0tU08gb.js";e();var n=t(),r=()=>(0,n.jsx)(`div`,{className:`op-loading op-loading-infinity w-[4rem] text-neutral`});export{r as t};

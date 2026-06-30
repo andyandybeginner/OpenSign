@@ -1503,6 +1503,7 @@ export const addInitialData = (signerPos, setXyPosition, value, userId) => {
 
 //function for embed document id
 export const embedDocId = async (pdfOriginalWH, pdfDoc, documentId) => {
+  return; // Return immediately to disable drawing the DocumentId header
   const appName = "OpenSign™";
   // `fontBytes` is used to embed custom font in pdf
   const fontBytes = await fileasbytes(
@@ -2583,9 +2584,15 @@ export const embedWidgetsToDoc = async (
         break; // Exit inner loop
       }
     }
-    form?.flatten();
   }
   if (!hasError) {
+    try {
+      const form = pdfDoc.getForm();
+      form.updateFieldAppearances();
+      form.flatten();
+    } catch (e) {
+      console.log("Err in form flatten:", e);
+    }
     const pdfBytes = await pdfDoc.saveAsBase64({ useObjectStreams: false });
     return pdfBytes;
   } else {
